@@ -1,0 +1,7 @@
+# Dependencias basicas
+requests
+lxml
+signxml
+cryptography
+# Opcional para NFS-e
+#-r requirements-nfse.txt
